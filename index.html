@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Антон Панкратов</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Unbounded:wght@300&display=swap">
+<style>
+/* quiet dark page, one warm light around the portrait; label column + content, stacked on phones */
+:root{color-scheme:dark;--bg:#111012;--surface:#19171b;--text:#ece8e1;--muted:#9c968f;--line:#2b292e;--accent:#f0b27c;
+--display:"Unbounded","Golos Text",system-ui,sans-serif;--body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);font-weight:300;overflow-wrap:anywhere;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding-left:24px;padding-right:24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-top:18px;padding-bottom:18px}
+.logo{font-family:var(--display);font-size:15px;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:15px}
+.top nav a{color:var(--muted);text-decoration:none;padding:8px 0;transition:color .2s}
+.top nav a:hover{color:var(--text)}
+@media (max-width:480px){.top nav{gap:0 14px;font-size:14px}}
+</style>
+<header class="top wrap">
+  <a class="logo" href="#top">Антон</a>
+  <nav aria-label="Разделы">
+    <a href="#about">О себе</a>
+    <a href="#hobbies">Увлечения</a>
+    <a href="#achievements">Достижения</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:56px;align-items:center;padding-top:56px;padding-bottom:88px}
+.hello{color:var(--muted);margin-bottom:8px}
+.hero h1{font-size:clamp(2.1rem,6vw,4.25rem);line-height:1.18;letter-spacing:-.02em;margin-bottom:24px}
+.hero h1 span{display:block}
+.lead{font-size:clamp(1.12rem,2.2vw,1.3rem);max-width:32ch;margin-bottom:32px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{text-decoration:none;font-weight:500;font-size:16px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--text);border-color:var(--text);color:var(--bg)}
+.btn.main:hover{background:var(--accent);border-color:var(--accent)}
+.portrait{display:flex;align-items:center;justify-content:center;aspect-ratio:3/4;border:1px solid var(--line);border-radius:999px 999px 16px 16px;overflow:hidden;background:radial-gradient(100% 65% at 82% 6%,rgba(240,178,124,.38),transparent 70%),var(--surface);box-shadow:24px -24px 90px -30px rgba(240,178,124,.45);animation:lamp 2.2s ease-out both}
+.mono{font-family:var(--display);font-weight:300;font-size:clamp(2.4rem,6vw,4.5rem);color:var(--accent)}
+@keyframes lamp{from{box-shadow:24px -24px 90px -30px rgba(240,178,124,0)}}
+@media (max-width:800px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:24px;padding-bottom:56px}
+  .portrait{order:-1;width:136px}
+}
+</style>
+<section class="hero wrap" id="top">
+  <div>
+    <p class="hello">Привет, меня зовут</p>
+    <h1><span>Антон</span> <span>Панкратов</span></h1>
+    <p class="lead">Я из Оренбурга. Занимаюсь борьбой и изучаю нейросети.</p>
+    <div class="actions">
+      <a class="btn main" href="#contacts">Связаться</a>
+      <a class="btn" href="#achievements">Достижения</a>
+    </div>
+  </div>
+  <figure class="portrait" aria-hidden="true"><span class="mono">АП</span></figure>
+</section>
+
+<style>
+.block{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px 40px;padding-top:80px;padding-bottom:80px;border-top:1px solid var(--line);align-items:start}
+.block h2{font-size:1.25rem;line-height:1.4}
+.about{font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.65;max-width:36ch}
+.about p+p{margin-top:1em}
+@media (max-width:720px){.block{grid-template-columns:minmax(0,1fr);padding-top:48px;padding-bottom:48px}}
+</style>
+<section class="block wrap" id="about">
+  <h2>О себе</h2>
+  <div class="about">
+    <p>Я занимаюсь борьбой и в 2025 году стал серебряным призёром области. Ещё изучаю нейросети и очень ими увлекаюсь.</p>
+    <p>Мечтаю построить свою карьеру. В свободное время люблю смотреть TikTok.</p>
+  </div>
+</section>
+
+<style>
+.hobbies{list-style:none}
+.hobbies li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.hobbies li:first-child{padding-top:0}
+.hobbies h3{font-size:1rem;line-height:1.6}
+.hobbies p{color:var(--muted)}
+@media (max-width:560px){.hobbies li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="block wrap" id="hobbies">
+  <h2>Увлечения</h2>
+  <ul class="hobbies">
+    <li><h3>Борьба</h3><p>Мой спорт: тренировки и соревнования.</p></li>
+    <li><h3>Нейросети</h3><p>Изучаю их и увлекаюсь ими.</p></li>
+    <li><h3>TikTok</h3><p>Смотрю в свободное время.</p></li>
+  </ul>
+</section>
+
+<style>
+.wins{list-style:none}
+.wins li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.wins li:first-child{padding-top:0}
+.year{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums;padding-top:3px}
+.wins h3{font-size:1.12rem;line-height:1.5;margin-bottom:6px}
+.wins p{color:var(--muted)}
+</style>
+<section class="block wrap" id="achievements">
+  <h2>Достижения</h2>
+  <ol class="wins">
+    <li><span class="year">2025</span><div><h3>Серебряный призёр области</h3><p>Соревнования по борьбе.</p></div></li>
+    <li><span class="year">2019</span><div><h3>Медаль по дзюдо</h3><p>Соревнования по дзюдо.</p></div></li>
+  </ol>
+</section>
+
+<style>
+.say{font-family:var(--display);font-weight:300;font-size:clamp(1.7rem,5vw,2.75rem);line-height:1.3;margin-bottom:32px}
+.contacts>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.contacts dt{color:var(--muted)}
+.contacts dd{overflow-wrap:anywhere;min-width:0}
+.contacts dd a{color:var(--accent);text-underline-offset:.22em}
+</style>
+<section class="block wrap" id="contacts">
+  <h2>Контакты</h2>
+  <div>
+    <p class="say">Напишите мне</p>
+    <dl class="contacts">
+      <div><dt>Telegram</dt><dd><a href="https://t.me/pts_156">@pts_156</a></dd></div>
+      <div><dt>Город</dt><dd>Оренбург</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:28px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+<footer class="wrap">
+  <span>Антон Панкратов</span>
+  <a href="#top">Наверх</a>
+</footer>
+
+</body>
+</html>
